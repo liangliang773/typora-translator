@@ -1,0 +1,32 @@
+{
+  "api_url": "http://0.0.0.0:8000/v1/chat/completions",
+  "api_key": "",
+  "model": "hunyuan-mt-7b",
+
+  "source_language": "Chinese",
+  "target_language": "English",
+
+  "translation_directions": {
+    "zh_to_en": {
+      "source_language": "Chinese",
+      "target_language": "English"
+    },
+    "en_to_zh": {
+      "source_language": "English",
+      "target_language": "Chinese"
+    }
+  },
+
+  "auto_detect_direction": true,
+  "auto_detect_default_direction": "zh_to_en",
+
+  "timeout": 60000,
+  "max_tokens": 2048,
+  "temperature": 0.2,
+  "output_mode": "replace",
+  "preserveMarkdown": true,
+  "server_port": 3000,
+
+  "cache_enabled": true,
+  "cache_file": "./cache.json"
+}
